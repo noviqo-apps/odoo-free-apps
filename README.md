@@ -6,6 +6,7 @@ Small, tested apps for Odoo Community and Enterprise. Free to use under LGPL-3. 
 |---|---|---|
 | `nq_access_report` | **Access Rights Report.** Pick a user and see every model they can read, write, create or delete, the record rules and the menus. Or pick a model and see who can reach it. XLSX export. | [Download](https://apps.odoo.com/apps/modules/14.0/nq_access_report) |
 | `nq_excel_export` | **Excel Export.** Adds "Export to Excel" to the Action menu of any list: real dates, numbers and money, frozen header, filters and a totals row. | [Download](https://apps.odoo.com/apps/modules/14.0/nq_excel_export) |
+| `nq_product_check` | **Product Data Check.** Finds duplicate and missing SKUs, barcodes, images and prices before you connect a shop. | [Download](https://apps.odoo.com/apps/modules/14.0/nq_product_check) |
 
 ## Install
 
