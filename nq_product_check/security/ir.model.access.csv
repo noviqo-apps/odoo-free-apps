@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_nq_product_check,nq.product.check,model_nq_product_check,base.group_user,1,1,1,1
+access_nq_product_check_line,nq.product.check.line,model_nq_product_check_line,base.group_user,1,1,1,1
+access_nq_product_check_summary,nq.product.check.summary,model_nq_product_check_summary,base.group_user,1,1,1,1
+access_nq_product_check_fill,nq.product.check.fill,model_nq_product_check_fill,base.group_user,1,1,1,1
+access_nq_product_check_fill_line,nq.product.check.fill.line,model_nq_product_check_fill_line,base.group_user,1,1,1,1
