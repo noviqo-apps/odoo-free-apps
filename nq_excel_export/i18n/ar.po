@@ -1,0 +1,80 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nq_excel_export
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20261112\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 19:31+0000\n"
+"PO-Revision-Date: 2026-12-11 19:31+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: ar\n"
+"Plural-Forms: \n"
+
+#. module: nq_excel_export
+#: model:ir.model,name:nq_excel_export.model_ir_actions_actions
+msgid "Actions"
+msgstr "الإجراءات"
+
+#. module: nq_excel_export
+#: model:ir.model.fields,field_description:nq_excel_export.field_ir_actions_actions__display_name
+#: model:ir.model.fields,field_description:nq_excel_export.field_nq_excel_export__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: nq_excel_export
+#: model:ir.model,name:nq_excel_export.model_nq_excel_export
+msgid "Excel Export"
+msgstr "تصدير إكسل"
+
+#. module: nq_excel_export
+#: model:ir.actions.server,name:nq_excel_export.action_export_xlsx
+msgid "Export to Excel"
+msgstr "تصدير إلى إكسل"
+
+#. module: nq_excel_export
+#: model:ir.model.fields,field_description:nq_excel_export.field_ir_actions_actions__id
+#: model:ir.model.fields,field_description:nq_excel_export.field_nq_excel_export__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: nq_excel_export
+#. odoo-python
+#: code:addons/nq_excel_export/models/excel_export.py:0
+msgid "No"
+msgstr "لا"
+
+#. module: nq_excel_export
+#. odoo-python
+#: code:addons/nq_excel_export/models/excel_export.py:0
+msgid "Select the records to export from a list view."
+msgstr "حدد السجلات المراد تصديرها من عرض القائمة."
+
+#. module: nq_excel_export
+#. odoo-python
+#: code:addons/nq_excel_export/models/excel_export.py:0
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: nq_excel_export
+#. odoo-python
+#: code:addons/nq_excel_export/models/excel_export.py:0
+msgid "Yes"
+msgstr "نعم"
+
+#. module: nq_excel_export
+#. odoo-python
+#: code:addons/nq_excel_export/models/excel_export.py:0
+msgid "You are not allowed to read %s."
+msgstr "غير مسموح لك بقراءة %s."
+
+#. module: nq_excel_export
+#. odoo-python
+#: code:addons/nq_excel_export/models/excel_export.py:0
+msgid "You can export at most %s records at once."
+msgstr "يمكنك تصدير %s سجل كحد أقصى في المرة الواحدة."
