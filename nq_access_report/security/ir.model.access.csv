@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_nq_access_report,nq.access.report,model_nq_access_report,base.group_system,1,1,1,1
+access_nq_access_report_line,nq.access.report.line,model_nq_access_report_line,base.group_system,1,1,1,1
+access_nq_access_report_menu,nq.access.report.menu,model_nq_access_report_menu,base.group_system,1,1,1,1
+access_nq_access_report_detail,nq.access.report.detail,model_nq_access_report_detail,base.group_system,1,1,1,1

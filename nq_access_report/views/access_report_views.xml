@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_nq_access_report_form" model="ir.ui.view">
+        <field name="name">nq.access.report.form</field>
+        <field name="model">nq.access.report</field>
+        <field name="arch" type="xml">
+            <form string="Access Rights Report" create="false" delete="false">
+                <header>
+                    <button name="action_generate" type="object" string="Generate Report" class="btn-primary"/>
+                    <button name="action_export_xlsx" type="object" string="Export to Excel"
+                            invisible="not generated"/>
+                    <button name="action_open_lines" type="object" string="Open as Full List"
+                            invisible="not generated"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>Access Rights Report</h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="mode" widget="radio"/>
+                            <field name="user_id" invisible="mode != 'user'" required="mode == 'user'"
+                                   options="{'no_create': True, 'no_open': True}"/>
+                            <field name="model_id" invisible="mode != 'model'" required="mode == 'model'"
+                                   options="{'no_create': True, 'no_open': True}"/>
+                            <field name="only_accessible"/>
+                        </group>
+                        <group>
+                            <field name="generated" invisible="1"/>
+                            <field name="summary" invisible="not generated"/>
+                        </group>
+                    </group>
+                    <div class="alert alert-info" role="alert" invisible="generated">
+                        Choose a user or a model and click <b>Generate Report</b>. This report only reads your
+                        security settings. It never changes them.
+                    </div>
+                    <notebook invisible="not generated">
+                        <page string="Models" name="models_user" invisible="mode != 'user'">
+                            <field name="model_line_ids" readonly="1">
+                                <list create="false" delete="false" edit="false">
+                                    <field name="model_label" width="220px"/>
+                                    <field name="model_name" optional="show" width="220px"/>
+                                    <field name="can_read" widget="boolean" width="70px"/>
+                                    <field name="can_write" widget="boolean" width="70px"/>
+                                    <field name="can_create" widget="boolean" width="70px"/>
+                                    <field name="can_unlink" widget="boolean" width="70px"/>
+                                    <field name="rule_count" string="Rules" width="70px"/>
+                                    <field name="rule_names" optional="show"/>
+                                    <field name="granted_by" optional="hide"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Menus" name="menus" invisible="mode != 'user'">
+                            <field name="menu_ids" readonly="1">
+                                <list create="false" delete="false" edit="false">
+                                    <field name="path"/>
+                                    <field name="app"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Groups" name="groups" invisible="mode != 'user'">
+                            <field name="group_names" readonly="1"/>
+                        </page>
+                        <page string="Users" name="users" invisible="mode != 'model'">
+                            <field name="user_line_ids" readonly="1">
+                                <list create="false" delete="false" edit="false">
+                                    <field name="user_id"/>
+                                    <field name="user_type"/>
+                                    <field name="can_read" widget="boolean" width="70px"/>
+                                    <field name="can_write" widget="boolean" width="70px"/>
+                                    <field name="can_create" widget="boolean" width="70px"/>
+                                    <field name="can_unlink" widget="boolean" width="70px"/>
+                                    <field name="rule_count" string="Rules" width="70px"/>
+                                    <field name="rule_names" optional="show"/>
+                                    <field name="granted_by" optional="hide"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Access lines and record rules" name="details" invisible="mode != 'model'">
+                            <field name="detail_ids" readonly="1">
+                                <list create="false" delete="false" edit="false">
+                                    <field name="kind"/>
+                                    <field name="name"/>
+                                    <field name="groups_text"/>
+                                    <field name="perm_read" widget="boolean" width="70px"/>
+                                    <field name="perm_write" widget="boolean" width="70px"/>
+                                    <field name="perm_create" widget="boolean" width="70px"/>
+                                    <field name="perm_unlink" widget="boolean" width="70px"/>
+                                    <field name="domain" optional="show"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                    <div class="text-muted small mt-4 nq-more-apps" style="text-align:center;">
+                        Need to change these rights without code?
+                        <a href="https://apps.odoo.com/apps/modules/19.0/nq_access_manager" target="_blank">Access Manager</a> -
+                        <a href="https://apps.odoo.com/apps/modules/19.0/nq_user_roles" target="_blank">RoleKit</a> -
+                        <a href="https://apps.odoo.com/apps/modules/19.0/nq_field_guard" target="_blank">Field Guard</a> -
+                        <a href="https://apps.odoo.com/apps/modules/browse?search=NOVIQO" target="_blank">more NOVIQO apps</a>
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_nq_access_report_line_user_full" model="ir.ui.view">
+        <field name="name">nq.access.report.line.user.full</field>
+        <field name="model">nq.access.report.line</field>
+        <field name="arch" type="xml">
+            <list string="Models" create="false" delete="false" edit="false">
+                <field name="model_label"/>
+                <field name="model_name"/>
+                <field name="can_read" widget="boolean" width="70px"/>
+                <field name="can_write" widget="boolean" width="70px"/>
+                <field name="can_create" widget="boolean" width="70px"/>
+                <field name="can_unlink" widget="boolean" width="70px"/>
+                <field name="rule_count" string="Rules" width="70px"/>
+                <field name="rule_names"/>
+                <field name="granted_by"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_nq_access_report_line_model_full" model="ir.ui.view">
+        <field name="name">nq.access.report.line.model.full</field>
+        <field name="model">nq.access.report.line</field>
+        <field name="arch" type="xml">
+            <list string="Users" create="false" delete="false" edit="false">
+                <field name="user_id"/>
+                <field name="user_type"/>
+                <field name="can_read" widget="boolean" width="70px"/>
+                <field name="can_write" widget="boolean" width="70px"/>
+                <field name="can_create" widget="boolean" width="70px"/>
+                <field name="can_unlink" widget="boolean" width="70px"/>
+                <field name="rule_count" string="Rules" width="70px"/>
+                <field name="rule_names"/>
+                <field name="granted_by"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_nq_access_report_line_search" model="ir.ui.view">
+        <field name="name">nq.access.report.line.search</field>
+        <field name="model">nq.access.report.line</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="model_label"/>
+                <field name="model_name"/>
+                <field name="user_id"/>
+                <filter name="can_write" string="Can edit" domain="[('can_write', '=', True)]"/>
+                <filter name="can_create" string="Can create" domain="[('can_create', '=', True)]"/>
+                <filter name="can_unlink" string="Can delete" domain="[('can_unlink', '=', True)]"/>
+                <filter name="read_only" string="Read only"
+                        domain="[('can_read', '=', True), ('can_write', '=', False), ('can_create', '=', False), ('can_unlink', '=', False)]"/>
+                <filter name="has_rules" string="With record rules" domain="[('rule_count', '>', 0)]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_nq_access_report" model="ir.actions.act_window">
+        <field name="name">Access Rights Report</field>
+        <field name="res_model">nq.access.report</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+    </record>
+
+    <!-- Entry from the Action menu of a user or a model -->
+    <record id="action_nq_access_report_for_user" model="ir.actions.act_window">
+        <field name="name">Access Rights Report</field>
+        <field name="res_model">nq.access.report</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="context">{'default_mode': 'user', 'default_user_id': active_id}</field>
+        <field name="binding_model_id" ref="base.model_res_users"/>
+        <field name="binding_view_types">form,list</field>
+        <field name="group_ids" eval="[(4, ref('base.group_system'))]"/>
+    </record>
+
+    <record id="action_nq_access_report_for_model" model="ir.actions.act_window">
+        <field name="name">Access Rights Report</field>
+        <field name="res_model">nq.access.report</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="context">{'default_mode': 'model', 'default_model_id': active_id}</field>
+        <field name="binding_model_id" ref="base.model_ir_model"/>
+        <field name="binding_view_types">form,list</field>
+        <field name="group_ids" eval="[(4, ref('base.group_system'))]"/>
+    </record>
+
+    <menuitem id="menu_nq_access_report" name="Access Rights Report"
+              parent="base.menu_administration" action="action_nq_access_report"
+              sequence="95" groups="base.group_system"/>
+</odoo>
