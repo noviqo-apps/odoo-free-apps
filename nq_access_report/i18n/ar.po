@@ -1,0 +1,458 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nq_access_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0-20261112\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 19:31+0000\n"
+"PO-Revision-Date: 2026-12-11 19:31+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: ar\n"
+"Plural-Forms: \n"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+msgid "%s models listed, %s readable, %s writable, %s menus visible"
+msgstr "عدد النماذج %s، منها %s للقراءة و%s للتعديل، و%s قائمة ظاهرة"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+msgid ""
+"%s users listed, %s can read, %s can write; %s access lines, %s record rules"
+msgstr "عدد المستخدمين %s، منهم %s يقرؤون و%s يعدّلون؛ %s سطر صلاحيات و%s قاعدة سجلات"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.actions.act_window,name:nq_access_report.action_nq_access_report
+#: model:ir.actions.act_window,name:nq_access_report.action_nq_access_report_for_model
+#: model:ir.actions.act_window,name:nq_access_report.action_nq_access_report_for_user
+#: model:ir.model,name:nq_access_report.model_nq_access_report
+#: model:ir.ui.menu,name:nq_access_report.menu_nq_access_report
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_form
+msgid "Access Rights Report"
+msgstr "تقرير صلاحيات الوصول"
+
+#. module: nq_access_report
+#: model:ir.model,name:nq_access_report.model_nq_access_report_detail
+msgid "Access Rights Report Detail"
+msgstr "تفاصيل تقرير صلاحيات الوصول"
+
+#. module: nq_access_report
+#: model:ir.model,name:nq_access_report.model_nq_access_report_line
+msgid "Access Rights Report Line"
+msgstr "سطر تقرير صلاحيات الوصول"
+
+#. module: nq_access_report
+#: model:ir.model,name:nq_access_report.model_nq_access_report_menu
+msgid "Access Rights Report Menu"
+msgstr "قائمة تقرير صلاحيات الوصول"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields.selection,name:nq_access_report.selection__nq_access_report_detail__kind__acl
+msgid "Access line"
+msgstr "سطر صلاحية"
+
+#. module: nq_access_report
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_form
+msgid "Access lines and record rules"
+msgstr "أسطر الصلاحيات وقواعد السجلات"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+msgid "Access lines and rules"
+msgstr "أسطر الصلاحيات والقواعد"
+
+#. module: nq_access_report
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__detail_ids
+msgid "Access rules"
+msgstr "قواعد الوصول"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_menu__app
+msgid "App"
+msgstr "التطبيق"
+
+#. module: nq_access_report
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_line_search
+msgid "Can create"
+msgstr "يستطيع الإنشاء"
+
+#. module: nq_access_report
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_line_search
+msgid "Can delete"
+msgstr "يستطيع الحذف"
+
+#. module: nq_access_report
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_line_search
+msgid "Can edit"
+msgstr "يستطيع التعديل"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+msgid "Choose a model first."
+msgstr "اختر النموذج أولاً."
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+msgid "Choose a user first."
+msgstr "اختر المستخدم أولاً."
+
+#. module: nq_access_report
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_form
+msgid ""
+"Choose a user or a model and click <b>Generate Report</b>. This report only reads your\n"
+"                        security settings. It never changes them."
+msgstr "اختر مستخدماً أو نموذجاً ثم اضغط <b>إنشاء التقرير</b>. هذا التقرير يقرأ إعدادات الأمان فقط ولا يغيّر فيها أي شيء."
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__perm_create
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__can_create
+msgid "Create"
+msgstr "إنشاء"
+
+#. module: nq_access_report
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__create_uid
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__create_uid
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__create_uid
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_menu__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: nq_access_report
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__create_date
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__create_date
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__create_date
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_menu__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__perm_unlink
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__can_unlink
+msgid "Delete"
+msgstr "حذف"
+
+#. module: nq_access_report
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__display_name
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__display_name
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__display_name
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_menu__display_name
+msgid "Display Name"
+msgstr "الاسم المعروض"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__domain
+msgid "Domain"
+msgstr "النطاق"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+msgid "Everyone (global rule)"
+msgstr "الجميع (قاعدة عامة)"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+msgid "Everyone (no group)"
+msgstr "الجميع (بدون مجموعة)"
+
+#. module: nq_access_report
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_form
+msgid "Export to Excel"
+msgstr "تصدير إلى إكسل"
+
+#. module: nq_access_report
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_form
+msgid "Generate Report"
+msgstr "إنشاء التقرير"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__generated
+msgid "Generated"
+msgstr "تاريخ الإنشاء"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__granted_by
+msgid "Granted by"
+msgstr "ممنوحة من"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__groups_text
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_form
+msgid "Groups"
+msgstr "المجموعات"
+
+#. module: nq_access_report
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__group_names
+msgid "Groups of the user"
+msgstr "مجموعات المستخدم"
+
+#. module: nq_access_report
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__only_accessible
+msgid "Hide rows with no access"
+msgstr "إخفاء الصفوف التي لا وصول لها"
+
+#. module: nq_access_report
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__id
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__id
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__id
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_menu__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+msgid "Internal"
+msgstr "داخلي"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__kind
+msgid "Kind"
+msgstr "النوع"
+
+#. module: nq_access_report
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__write_uid
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__write_uid
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__write_uid
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_menu__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: nq_access_report
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__write_date
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__write_date
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__write_date
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_menu__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: nq_access_report
+#: model:ir.model.fields,help:nq_access_report.field_nq_access_report__only_accessible
+msgid "Leave out the models (or users) that have no access at all."
+msgstr "استبعاد النماذج (أو المستخدمين) الذين ليس لهم أي وصول."
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_menu__path
+msgid "Menu"
+msgstr "القائمة"
+
+#. module: nq_access_report
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_menu__menu_id
+msgid "Menu record"
+msgstr "سجل القائمة"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__menu_ids
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_form
+msgid "Menus"
+msgstr "القوائم"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__model_id
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__model_label
+msgid "Model"
+msgstr "النموذج"
+
+#. module: nq_access_report
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__model_id
+msgid "Model record"
+msgstr "سجل النموذج"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__model_line_ids
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_form
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_line_user_full
+msgid "Models"
+msgstr "النماذج"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__name
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: nq_access_report
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_form
+msgid "Open as Full List"
+msgstr "فتح كقائمة كاملة"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+msgid "Portal / public"
+msgstr "بوابة / عام"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__perm_read
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__can_read
+msgid "Read"
+msgstr "قراءة"
+
+#. module: nq_access_report
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_line_search
+msgid "Read only"
+msgstr "قراءة فقط"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields.selection,name:nq_access_report.selection__nq_access_report_detail__kind__rule
+msgid "Record rule"
+msgstr "قاعدة سجلات"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__rule_count
+msgid "Record rules"
+msgstr "قواعد السجلات"
+
+#. module: nq_access_report
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__mode
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__report_id
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__report_id
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_menu__report_id
+msgid "Report"
+msgstr "التقرير"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+msgid "Result"
+msgstr "النتيجة"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__rule_names
+msgid "Rule names"
+msgstr "أسماء القواعد"
+
+#. module: nq_access_report
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_form
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_line_model_full
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_line_user_full
+msgid "Rules"
+msgstr "القواعد"
+
+#. module: nq_access_report
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__summary
+msgid "Summary"
+msgstr "الملخص"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__model_name
+msgid "Technical name"
+msgstr "الاسم التقني"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+msgid "This model has no access rules (abstract or not loaded)."
+msgstr "هذا النموذج ليس له قواعد وصول (مجرد أو غير محمّل)."
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__user_type
+msgid "Type"
+msgstr "النوع"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__user_id
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__user_id
+msgid "User"
+msgstr "المستخدم"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report__user_line_ids
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_form
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_line_model_full
+msgid "Users"
+msgstr "المستخدمون"
+
+#. module: nq_access_report
+#: model:ir.model.fields.selection,name:nq_access_report.selection__nq_access_report__mode__user
+msgid "What can a user access?"
+msgstr "ماذا يستطيع المستخدم الوصول إليه؟"
+
+#. module: nq_access_report
+#: model:ir.model.fields.selection,name:nq_access_report.selection__nq_access_report__mode__model
+msgid "Who can access a model?"
+msgstr "من يستطيع الوصول إلى نموذج؟"
+
+#. module: nq_access_report
+#: model_terms:ir.ui.view,arch_db:nq_access_report.view_nq_access_report_line_search
+msgid "With record rules"
+msgstr "بقواعد سجلات"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_detail__perm_write
+#: model:ir.model.fields,field_description:nq_access_report.field_nq_access_report_line__can_write
+msgid "Write"
+msgstr "تعديل"
+
+#. module: nq_access_report
+#. odoo-python
+#: code:addons/nq_access_report/models/access_report.py:0
+msgid "Yes"
+msgstr "نعم"
