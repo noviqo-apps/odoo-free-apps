@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Check form -->
+    <record id="view_nq_product_check_form" model="ir.ui.view">
+        <field name="name">nq.product.check.form</field>
+        <field name="model">nq.product.check</field>
+        <field name="arch" type="xml">
+            <form string="Product Data Check" create="false" delete="false">
+                <header>
+                    <button name="action_check" type="object" string="Check my products" class="btn-primary"
+                            invisible="state == 'done'"/>
+                    <button name="action_check" type="object" string="Check again" invisible="state != 'done'"/>
+                    <button name="action_open_lines" type="object" string="Open as Full List"
+                            invisible="state != 'done'"/>
+                    <button name="action_export_xlsx" type="object" string="Export to Excel"
+                            invisible="state != 'done'"/>
+                    <button name="action_open_fill" type="object" string="Fill missing SKUs"
+                            invisible="state != 'done' or not can_fill or missing_sku_count == 0"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>Product Data Check</h1>
+                    </div>
+                    <div class="alert alert-info" role="alert" invisible="state == 'done'">
+                        Run this before you connect Odoo to Shopify, Amazon, WooCommerce or PrestaShop: those
+                        connectors match products by SKU. The check only reads your products. The only thing this
+                        app can change is the optional <b>Fill missing SKUs</b>, and it shows a preview first.
+                    </div>
+                    <field name="state" invisible="1"/>
+                    <field name="can_fill" invisible="1"/>
+                    <field name="missing_sku_count" invisible="1"/>
+                    <group invisible="state != 'done'">
+                        <group>
+                            <field name="summary" nolabel="1" colspan="2" class="fs-4 fw-bold"/>
+                            <field name="scope_text" nolabel="1" colspan="2" class="text-muted"/>
+                        </group>
+                        <group>
+                            <field name="ready_rule" nolabel="1" colspan="2" class="text-muted"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Summary" name="summary" invisible="state != 'done'">
+                            <field name="summary_ids" readonly="1">
+                                <list create="false" delete="false" edit="false">
+                                    <field name="problem"/>
+                                    <field name="count" width="120px"/>
+                                    <field name="percent" width="160px"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Problems" name="problems" invisible="state != 'done'">
+                            <field name="line_ids" readonly="1">
+                                <list create="false" delete="false" edit="false">
+                                    <field name="product_id"/>
+                                    <field name="sku"/>
+                                    <field name="problem"/>
+                                    <field name="value"/>
+                                    <field name="detail" optional="show"/>
+                                    <button name="action_open_product" type="object" icon="fa-external-link"
+                                            title="Open product"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="What to check" name="settings">
+                            <group>
+                                <group string="Products">
+                                    <field name="only_sellable"/>
+                                    <field name="category_id" placeholder="All categories"
+                                           options="{'no_create': True, 'no_open': True}"/>
+                                    <field name="include_archived"/>
+                                </group>
+                            </group>
+                            <group>
+                                <group string="SKU and barcode">
+                                    <field name="do_sku_missing"/>
+                                    <field name="do_sku_duplicate"/>
+                                    <field name="do_sku_spaces"/>
+                                    <field name="do_barcode_missing"/>
+                                    <field name="do_barcode_duplicate"/>
+                                    <field name="do_barcode_digit"/>
+                                </group>
+                                <group string="Content and price">
+                                    <field name="do_image_missing"/>
+                                    <field name="do_price_zero"/>
+                                    <field name="do_cost_above_price"/>
+                                    <field name="do_weight_missing"/>
+                                    <field name="do_description_missing"/>
+                                </group>
+                            </group>
+                        </page>
+                    </notebook>
+                    <div class="text-muted small mt-4 nq-more-apps" style="text-align:center;">
+                        Selling online? These connectors match your products by SKU:
+                        <a href="https://apps.odoo.com/apps/modules/20.0/nq_shopify" target="_blank">Shopify</a> -
+                        <a href="https://apps.odoo.com/apps/modules/20.0/nq_amazon" target="_blank">Amazon</a> -
+                        <a href="https://apps.odoo.com/apps/modules/20.0/nq_woocommerce" target="_blank">WooCommerce</a> -
+                        <a href="https://apps.odoo.com/apps/modules/20.0/nq_prestashop" target="_blank">PrestaShop</a> -
+                        <a href="https://apps.odoo.com/apps/modules/browse?search=NOVIQO" target="_blank">more NOVIQO apps</a>
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Problem lines -->
+    <record id="view_nq_product_check_line_full" model="ir.ui.view">
+        <field name="name">nq.product.check.line.full</field>
+        <field name="model">nq.product.check.line</field>
+        <field name="arch" type="xml">
+            <list string="Product problems" create="false" delete="false" edit="false">
+                <field name="product_id"/>
+                <field name="sku"/>
+                <field name="problem"/>
+                <field name="value"/>
+                <field name="detail"/>
+                <field name="categ_id" optional="show"/>
+                <button name="action_open_product" type="object" icon="fa-external-link" title="Open product"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_nq_product_check_line_form" model="ir.ui.view">
+        <field name="name">nq.product.check.line.form</field>
+        <field name="model">nq.product.check.line</field>
+        <field name="arch" type="xml">
+            <form string="Product problem" create="false" delete="false" edit="false">
+                <header>
+                    <button name="action_open_product" type="object" string="Open product" class="btn-primary"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="product_id" options="{'no_open': False}"/>
+                            <field name="sku"/>
+                            <field name="categ_id"/>
+                        </group>
+                        <group>
+                            <field name="problem"/>
+                            <field name="value"/>
+                            <field name="detail"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_nq_product_check_line_search" model="ir.ui.view">
+        <field name="name">nq.product.check.line.search</field>
+        <field name="model">nq.product.check.line</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="product_name" string="Product"/>
+                <field name="sku"/>
+                <field name="value"/>
+                <field name="categ_id"/>
+                <filter name="sku_all" string="SKU problems"
+                        domain="[('problem', 'in', ['sku_missing', 'sku_duplicate', 'sku_spaces'])]"/>
+                <filter name="barcode_all" string="Barcode problems"
+                        domain="[('problem', 'in', ['barcode_missing', 'barcode_duplicate', 'barcode_digit'])]"/>
+                <separator/>
+                <filter name="f_sku_missing" string="Missing SKU" domain="[('problem', '=', 'sku_missing')]"/>
+                <filter name="f_sku_duplicate" string="Duplicate SKU" domain="[('problem', '=', 'sku_duplicate')]"/>
+                <filter name="f_sku_spaces" string="SKU with spaces" domain="[('problem', '=', 'sku_spaces')]"/>
+                <filter name="f_barcode_missing" string="Missing barcode" domain="[('problem', '=', 'barcode_missing')]"/>
+                <filter name="f_barcode_duplicate" string="Duplicate barcode" domain="[('problem', '=', 'barcode_duplicate')]"/>
+                <filter name="f_barcode_digit" string="Wrong check digit" domain="[('problem', '=', 'barcode_digit')]"/>
+                <filter name="f_image_missing" string="Missing image" domain="[('problem', '=', 'image_missing')]"/>
+                <filter name="f_price_zero" string="Price is zero" domain="[('problem', '=', 'price_zero')]"/>
+                <filter name="f_cost_above_price" string="Cost above price" domain="[('problem', '=', 'cost_above_price')]"/>
+                <filter name="f_weight_missing" string="Missing weight" domain="[('problem', '=', 'weight_missing')]"/>
+                <filter name="f_description_missing" string="Missing description" domain="[('problem', '=', 'description_missing')]"/>
+                <separator/>
+                <filter name="group_problem" string="Problem" context="{'group_by': 'problem'}"/>
+                <filter name="group_categ" string="Category" context="{'group_by': 'categ_id'}"/>
+                <filter name="group_product" string="Product" context="{'group_by': 'product_id'}"/>
+            </search>
+        </field>
+    </record>
+
+    <!-- Fill missing SKUs -->
+    <record id="view_nq_product_check_fill_form" model="ir.ui.view">
+        <field name="name">nq.product.check.fill.form</field>
+        <field name="model">nq.product.check.fill</field>
+        <field name="arch" type="xml">
+            <form string="Fill missing SKUs" create="false" delete="false">
+                <header>
+                    <button name="action_preview" type="object" string="Preview" class="btn-primary"
+                            invisible="state != 'draft' or not can_write"/>
+                    <button name="action_preview" type="object" string="Preview again"
+                            invisible="state != 'preview' or not can_write"/>
+                    <button name="action_apply" type="object" string="Fill these SKUs" class="btn-primary"
+                            invisible="state != 'preview' or planned_count == 0 or not can_write"
+                            confirm="Write these SKUs on the products now? Only products that still have an empty SKU are changed."/>
+                    <button name="action_check_again" type="object" string="Check my products again"
+                            invisible="state != 'done'"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1>Fill missing SKUs</h1>
+                    </div>
+                    <field name="state" invisible="1"/>
+                    <field name="can_write" invisible="1"/>
+                    <div class="alert alert-warning" role="alert" invisible="can_write">
+                        You are not allowed to change products, so you cannot fill SKUs. Ask a product manager.
+                    </div>
+                    <div class="alert alert-info" role="alert" invisible="state != 'draft'">
+                        Gives a SKU (internal reference) to the variants that have none. Variants that already have
+                        a SKU are never touched, and a number that is already used by another product is skipped.
+                        Click <b>Preview</b> to see the result before anything is written.
+                    </div>
+                    <group>
+                        <group string="Products">
+                            <field name="only_sellable" readonly="state == 'done'"/>
+                            <field name="category_id" placeholder="All categories"
+                                   options="{'no_create': True, 'no_open': True}" readonly="state == 'done'"/>
+                            <field name="include_archived" readonly="state == 'done'"/>
+                        </group>
+                        <group string="New SKUs">
+                            <field name="prefix" readonly="state == 'done'"/>
+                            <field name="start_number" readonly="state == 'done'"/>
+                            <field name="padding" readonly="state == 'done'"/>
+                            <field name="example"/>
+                        </group>
+                    </group>
+                    <group invisible="state == 'draft'">
+                        <field name="planned_count"/>
+                        <field name="done_count" invisible="state != 'done'"/>
+                        <field name="skipped_count" invisible="state != 'done'"/>
+                    </group>
+                    <div class="alert alert-warning" role="alert" invisible="state != 'preview' or planned_count != 0">
+                        No variant with an empty SKU was found for these products.
+                    </div>
+                    <field name="line_ids" readonly="1" invisible="state == 'draft'">
+                        <list create="false" delete="false" edit="false">
+                            <field name="product_id"/>
+                            <field name="new_sku"/>
+                            <field name="status"/>
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_nq_product_check" model="ir.actions.act_window">
+        <field name="name">Check my products</field>
+        <field name="res_model">nq.product.check</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+    </record>
+
+    <menuitem id="menu_nq_product_check_root" name="Product Data Check" sequence="85"
+              web_icon="nq_product_check,static/description/icon.png" groups="base.group_user"/>
+    <menuitem id="menu_nq_product_check" name="Check my products" parent="menu_nq_product_check_root"
+              action="action_nq_product_check" sequence="10" groups="base.group_user"/>
+</odoo>
