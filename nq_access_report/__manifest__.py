@@ -4,7 +4,7 @@
                "rules that apply and the menus they see. Pick a model and see who can access it. "
                "Export to Excel. Read-only. Keywords: access rights report, user permissions, "
                "security audit, who can access, access report, record rules, user access.",
-    "version": "15.0.1.0.1",
+    "version": "15.0.1.0.3",
     "category": "Extra Tools",
     "author": "NOVIQO",
     "website": "https://apps.odoo.com/apps/modules/browse?search=NOVIQO",

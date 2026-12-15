@@ -1,0 +1,829 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* nq_product_check
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20261112\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 15:48+0000\n"
+"PO-Revision-Date: 2026-12-15 15:48+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_summary__percent
+msgid "% of variants checked"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "%(kind)s: the last digit should be %(digit)s"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid ""
+"%(total)s variants checked - %(percent)s%% ready to sync (%(ready)s without "
+"any problem)"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid ""
+"A variant is ready to sync when none of the checks you ran found a problem "
+"with it. Each variant is counted once, however many problems it has. Ready "
+"to sync (%) = variants without any problem / variants checked x 100."
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_fill_form
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "All categories"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "All products"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,help:nq_product_check.field_nq_product_check__include_archived
+#: model:ir.model.fields,help:nq_product_check.field_nq_product_check_fill__include_archived
+#: model:ir.model.fields,help:nq_product_check.field_nq_product_check_scope__include_archived
+msgid "Also check archived variants (and compare duplicates with them)."
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "Amazon"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "Archived included"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "Archived not included"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Barcode problems"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_line__problem__barcode_digit
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_summary__problem__barcode_digit
+msgid "Barcode with a wrong check digit"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__do_barcode_digit
+msgid "Barcode with a wrong check digit (EAN-13, UPC-A)"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__can_fill
+msgid "Can Fill"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__can_write
+msgid "Can Write"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__categ_id
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Category"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "Category: %s"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__check_id
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__check_id
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_summary__check_id
+msgid "Check"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "Check again"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.actions.act_window,name:nq_product_check.action_nq_product_check
+#: model:ir.ui.menu,name:nq_product_check.menu_nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "Check my products"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_fill_form
+msgid "Check my products again"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__scope_text
+msgid "Checked"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "Companies: %s"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "Content and price"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Cost above price"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__do_cost_above_price
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_line__problem__cost_above_price
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_summary__problem__cost_above_price
+msgid "Cost is higher than the sale price"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__create_uid
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__create_uid
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill_line__create_uid
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__create_uid
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_summary__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__create_date
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__create_date
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill_line__create_date
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__create_date
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_summary__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__value
+msgid "Current value"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__detail
+msgid "Detail"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__padding
+msgid "Digits"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__display_name
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__display_name
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill_line__display_name
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__display_name
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_scope__display_name
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_summary__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check__state__done
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_fill__state__done
+msgid "Done"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__do_sku_duplicate
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_line__problem__sku_duplicate
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_summary__problem__sku_duplicate
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Duplicate SKU"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__do_barcode_duplicate
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_line__problem__barcode_duplicate
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_summary__problem__barcode_duplicate
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Duplicate barcode"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__example
+msgid "Example"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "Export to Excel"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill_line__fill_id
+msgid "Fill"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model,name:nq_product_check.model_nq_product_check_fill
+msgid "Fill Missing SKUs"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model,name:nq_product_check.model_nq_product_check_fill_line
+msgid "Fill Missing SKUs Line"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: code:addons/nq_product_check/models/sku_fill.py:0
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_fill_form
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "Fill missing SKUs"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_fill_form
+msgid "Fill these SKUs"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__done_count
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_fill_line__status__done
+msgid "Filled"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__start_number
+msgid "First number"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "Generated"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_fill_form
+msgid ""
+"Gives a SKU (internal reference) to the variants that have none. Variants that already have\n"
+"                        a SKU are never touched, and a number that is already used by another product is skipped.\n"
+"                        Click <b>Preview</b> to see the result before anything is written."
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__id
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__id
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill_line__id
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__id
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_scope__id
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_summary__id
+msgid "ID"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__include_archived
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__include_archived
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_scope__include_archived
+msgid "Include archived products"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__write_uid
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__write_uid
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill_line__write_uid
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__write_uid
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_summary__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__write_date
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__write_date
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill_line__write_date
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__write_date
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_summary__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,help:nq_product_check.field_nq_product_check__category_id
+#: model:ir.model.fields,help:nq_product_check.field_nq_product_check_fill__category_id
+#: model:ir.model.fields,help:nq_product_check.field_nq_product_check_scope__category_id
+msgid "Leave empty for every category. Sub-categories are included."
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_line__problem__sku_missing
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_summary__problem__sku_missing
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Missing SKU"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__do_sku_missing
+msgid "Missing SKU (internal reference)"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__missing_sku_count
+msgid "Missing Sku Count"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__do_barcode_missing
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_line__problem__barcode_missing
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_summary__problem__barcode_missing
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Missing barcode"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Missing description"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__do_image_missing
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_line__problem__image_missing
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_summary__problem__image_missing
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Missing image"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__do_description_missing
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_line__problem__description_missing
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_summary__problem__description_missing
+msgid "Missing sales description"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_line__problem__weight_missing
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_summary__problem__weight_missing
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Missing weight"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__do_weight_missing
+msgid "Missing weight (goods only)"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__name
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__name
+msgid "Name"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill_line__new_sku
+msgid "New SKU"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_fill_form
+msgid "New SKUs"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_fill_form
+msgid "No variant with an empty SKU was found for these products."
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,help:nq_product_check.field_nq_product_check_fill__padding
+msgid "Numbers are padded with zeros: 5 digits give 00001."
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,help:nq_product_check.field_nq_product_check_fill__start_number
+msgid ""
+"Numbers that would give a SKU already in use (any product you can see, "
+"archived too) are skipped."
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,help:nq_product_check.field_nq_product_check__only_sellable
+#: model:ir.model.fields,help:nq_product_check.field_nq_product_check_fill__only_sellable
+#: model:ir.model.fields,help:nq_product_check.field_nq_product_check_scope__only_sellable
+msgid "Only products that have 'Can be Sold' ticked."
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "Open as Full List"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_form
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_full
+msgid "Open product"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_fill_line__status__planned
+msgid "Planned"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__prefix
+msgid "Prefix"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "PrestaShop"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__line_ids
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_fill__state__preview
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_fill_form
+msgid "Preview"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_fill_form
+msgid "Preview again"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Price is zero"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__problem
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_summary__problem
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Problem"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__summary_ids
+msgid "Problem summary"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__line_ids
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "Problems"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill_line__product_id
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__product_id
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Product"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model,name:nq_product_check.model_nq_product_check_scope
+msgid "Product Check Scope"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model:ir.model,name:nq_product_check.model_nq_product_check
+#: model:ir.ui.menu,name:nq_product_check.menu_nq_product_check_root
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "Product Data Check"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model,name:nq_product_check.model_nq_product_check_line
+msgid "Product Data Check Line"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model,name:nq_product_check.model_nq_product_check_summary
+msgid "Product Data Check Summary"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__category_id
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__category_id
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_scope__category_id
+msgid "Product category"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__product_name
+msgid "Product name"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_form
+msgid "Product problem"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_full
+msgid "Product problems"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_fill_form
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "Products"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,help:nq_product_check.field_nq_product_check_fill__prefix
+msgid "Put in front of every new SKU, for example SKU-."
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__ready_rule
+msgid "Ready Rule"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__ready_count
+msgid "Ready to sync"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__ready_percent
+msgid "Ready to sync (%)"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__summary
+msgid "Result"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "Rule"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid ""
+"Run this before you connect Odoo to Shopify, Amazon, WooCommerce or PrestaShop: those\n"
+"                        connectors match products by SKU. The check only reads your products. The only thing this\n"
+"                        app can change is the optional <b>Fill missing SKUs</b>, and it shows a preview first."
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__sku
+msgid "SKU"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "SKU and barcode"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "SKU problems"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__do_sku_spaces
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_line__problem__sku_spaces
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_summary__problem__sku_spaces
+msgid "SKU with leading or trailing spaces"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "SKU with spaces"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__planned_count
+msgid "SKUs to fill"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__do_price_zero
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_line__problem__price_zero
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_summary__problem__price_zero
+msgid "Sale price is zero"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "Sale price: %s"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "Scope"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__only_sellable
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__only_sellable
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_scope__only_sellable
+msgid "Sellable products only"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "Selling online? These connectors match your products by SKU:"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_line__sequence
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_summary__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_fill__state__draft
+msgid "Settings"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "Shopify"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "Should be: %s"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__signature
+msgid "Signature"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__skipped_count
+#: model:ir.model.fields.selection,name:nq_product_check.selection__nq_product_check_fill_line__status__skipped
+msgid "Skipped"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__state
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill__state
+msgid "State"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_fill_line__status
+msgid "Status"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "Summary"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/sku_fill.py:0
+msgid ""
+"The first number cannot be negative and the digits must be between 0 and 12."
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/sku_fill.py:0
+msgid "The settings changed after the preview. Click Preview again."
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "This product no longer exists."
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "Tick at least one check."
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+msgid "Used by %s variants"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check_summary__count
+msgid "Variants"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/product_check.py:0
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__total_count
+msgid "Variants checked"
+msgstr ""
+
+#. module: nq_product_check
+#: model:ir.model.fields,field_description:nq_product_check.field_nq_product_check__problem_count
+msgid "Variants with a problem"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "What to check"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "WooCommerce"
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_fill_form
+msgid ""
+"Write these SKUs on the products now? Only products that still have an empty"
+" SKU are changed."
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_line_search
+msgid "Wrong check digit"
+msgstr ""
+
+#. module: nq_product_check
+#. odoo-python
+#: code:addons/nq_product_check/models/sku_fill.py:0
+msgid "You are not allowed to change products, so you cannot fill SKUs."
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_fill_form
+msgid ""
+"You are not allowed to change products, so you cannot fill SKUs. Ask a "
+"product manager."
+msgstr ""
+
+#. module: nq_product_check
+#: model_terms:ir.ui.view,arch_db:nq_product_check.view_nq_product_check_form
+msgid "more NOVIQO apps"
+msgstr ""
