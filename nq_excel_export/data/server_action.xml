@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Not bound to one model: ir.actions.actions.get_bindings() adds it to the Action menu of
+         the list view of every model (see models/ir_actions.py). -->
+    <record id="action_export_xlsx" model="ir.actions.server">
+        <field name="name">Export to Excel</field>
+        <field name="model_id" ref="base.model_res_partner"/>
+        <field name="state">code</field>
+        <!-- Needed so the user is not required to have write access to the model to run it. -->
+        <field name="groups_id" eval="[(4, ref('base.group_user'))]"/>
+        <field name="binding_view_types">list</field>
+        <field name="code">action = env['nq.excel.export'].export_action(
+    env.context.get('active_model'),
+    env.context.get('active_ids'),
+    env.context.get('active_domain'),
+)</field>
+    </record>
+</odoo>
