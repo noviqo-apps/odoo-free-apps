@@ -1,0 +1,5 @@
+id,name,model_id,group_id/id,operation,domain
+access_nq_access_report,nq.access.report,nq.access.report,base.group_system,crud,
+access_nq_access_report_line,nq.access.report.line,nq.access.report.line,base.group_system,crud,
+access_nq_access_report_menu,nq.access.report.menu,nq.access.report.menu,base.group_system,crud,
+access_nq_access_report_detail,nq.access.report.detail,nq.access.report.detail,base.group_system,crud,
