@@ -4,7 +4,7 @@
                "a formatted XLSX with the list's columns, real dates, numbers and money, a frozen "
                "bold header, filters and a totals row. Keywords: excel export, xlsx, export list, "
                "export to excel, download excel, spreadsheet.",
-    "version": "18.0.1.0.1",
+    "version": "18.0.1.0.3",
     "category": "Extra Tools",
     "author": "NOVIQO",
     "website": "https://apps.odoo.com/apps/modules/browse?search=NOVIQO",
